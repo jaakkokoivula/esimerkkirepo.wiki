@@ -17,4 +17,4 @@ Koneeseen asennettiin seuraavat Office-ohjelmat.
 
 ![Office-ohjelmien valinnat](https://github.com/jaakkokoivula/esimerkkirepo/commit/7ab7a9a833a971e268240ff454d7c3c8ab267920#diff-f95cb680f5e6950eec3b14282fafe473cd48a1d6689489b1b861f4abf056c78e)
 
-1) Asennettavat osat valintana "Suorita kaikki paikallisena" 2) Valintojen jälkeen painetaan Asenna-painiketta.
+Asennettavat osat valintana "Suorita kaikki paikallisena" (1). Valintojen jälkeen painetaan Asenna-painiketta. (2)
